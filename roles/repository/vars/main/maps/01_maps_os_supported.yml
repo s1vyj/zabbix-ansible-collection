@@ -122,6 +122,10 @@ repository_map_os_support:
       '7.0': ["x86_64", "aarch64"]
       '7.2': ["x86_64", "aarch64"]
       '7.4': ["x86_64", "aarch64"]
+    '13':
+      '7.0': ["x86_64", "aarch64"]
+      '7.2': ["x86_64", "aarch64"]
+      '7.4': ["x86_64", "aarch64"]
   Raspbian:
     '10':
       '6.0': ["armv6l", "armv7l"]

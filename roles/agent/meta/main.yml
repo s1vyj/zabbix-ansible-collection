@@ -32,6 +32,7 @@ galaxy_info:
         - focal  # 20.04
     - name: Debian
       versions:
+        - trixie  # 13
         - bookworm  # 12
         - bullseye  # 11
         - buster  # 10
